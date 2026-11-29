@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:30:09.593Z",
+  "generatedAt": "2026-11-29T06:48:15.432Z",
   "groupingNote": "Metrics are grouped by real Jira project (no Pod/DM field exists yet). Update PROJECTS + grouping in fetch-jira-data.js once Pods/DMs are tracked in Jira.",
   "projects": [
     {
